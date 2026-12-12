@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Designer — Dashboard</title>
+    <meta name="description" content="A clean dashboard for an AI designer: renders, pipeline and delivery in one view." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span class="mark" aria-hidden="true"></span>
+        <span>AI Designer</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#overview" class="active">Overview</a>
+        <a href="#renders">Renders</a>
+        <a href="#pipeline">Pipeline</a>
+      </nav>
+      <div class="user" title="kamal thapaliya">KT</div>
+    </header>
+
+    <main>
+      <section class="intro" id="overview">
+        <p class="eyebrow">Overview</p>
+        <h1>Design cockpit</h1>
+        <p class="sub">One view of your prompts, renders and delivery queue.</p>
+      </section>
+
+      <section class="player-card" aria-labelledby="latest-title">
+        <div class="player-head">
+          <div>
+            <p class="label">Latest render</p>
+            <h2 id="latest-title">Made with code</h2>
+          </div>
+          <span class="badge done">Ready</span>
+        </div>
+
+        <div class="video-wrap">
+          <video
+            src="assets/demo.mp4"
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/poster.png"
+          ></video>
+        </div>
+
+        <dl class="meta">
+          <div><dt>Length</dt><dd>10 s</dd></div>
+          <div><dt>Size</dt><dd>1920 × 1080</dd></div>
+          <div><dt>Format</dt><dd>MP4 · 30 fps</dd></div>
+          <div><dt>Source</dt><dd>Remotion</dd></div>
+        </dl>
+      </section>
+
+      <section class="stats" aria-label="Key numbers">
+        <div class="stat">
+          <p class="label">Renders this month</p>
+          <p class="value">128</p>
+          <p class="note up">+18 vs last month</p>
+        </div>
+        <div class="stat">
+          <p class="label">Avg render time</p>
+          <p class="value">3m 20s</p>
+          <p class="note">Last 30 days</p>
+        </div>
+        <div class="stat">
+          <p class="label">Active projects</p>
+          <p class="value">6</p>
+          <p class="note">2 in review</p>
+        </div>
+        <div class="stat">
+          <p class="label">Queue</p>
+          <p class="value">2</p>
+          <p class="note">Waiting to render</p>
+        </div>
+      </section>
+
+      <section class="columns">
+        <div class="card" id="pipeline">
+          <div class="card-head">
+            <h2>Pipeline</h2>
+            <span class="muted">This week</span>
+          </div>
+          <ol class="steps">
+            <li class="step done">
+              <span class="dot"></span>
+              <div><p class="step-name">Brief</p><p class="step-note">Locked with client</p></div>
+            </li>
+            <li class="step done">
+              <span class="dot"></span>
+              <div><p class="step-name">Moodboard</p><p class="step-note">3 boards approved</p></div>
+            </li>
+            <li class="step active">
+              <span class="dot"></span>
+              <div><p class="step-name">Generate</p><p class="step-note">12 of 20 variants</p></div>
+            </li>
+            <li class="step">
+              <span class="dot"></span>
+              <div><p class="step-name">Review</p><p class="step-note">Not started</p></div>
+            </li>
+            <li class="step">
+              <span class="dot"></span>
+              <div><p class="step-name">Delivery</p><p class="step-note">Not started</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="card" id="renders">
+          <div class="card-head">
+            <h2>Recent renders</h2>
+            <span class="muted">Sample data</span>
+          </div>
+          <ul class="list">
+            <li>
+              <div class="thumb" style="--a: #8b5cf6; --b: #22d3ee"></div>
+              <div class="row-main"><p>Made with code</p><p class="muted">Intro clip · 10 s</p></div>
+              <span class="badge done">Ready</span>
+            </li>
+            <li>
+              <div class="thumb" style="--a: #f472b6; --b: #8b5cf6"></div>
+              <div class="row-main"><p>Brand loop</p><p class="muted">Square · 6 s</p></div>
+              <span class="badge done">Ready</span>
+            </li>
+            <li>
+              <div class="thumb" style="--a: #22d3ee; --b: #0ea5e9"></div>
+              <div class="row-main"><p>Product teaser</p><p class="muted">Wide · 15 s</p></div>
+              <span class="badge run">Rendering</span>
+            </li>
+            <li>
+              <div class="thumb" style="--a: #f59e0b; --b: #f472b6"></div>
+              <div class="row-main"><p>Story set</p><p class="muted">Vertical · 9:16</p></div>
+              <span class="badge wait">Queued</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Sample dashboard. Video made with Remotion.</p>
+      <p class="muted">Built for kamalthapalia</p>
+    </footer>
+  </body>
+</html>
