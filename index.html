@@ -3,8 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI Designer — Dashboard</title>
-    <meta name="description" content="A clean dashboard for an AI designer: renders, pipeline and delivery in one view." />
+    <title>Scroll — Explainer dashboard</title>
+    <meta
+      name="description"
+      content="A 40-second explainer on why it is hard to stop scrolling, made with Remotion. Watch the film and read the story beats."
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -14,134 +17,178 @@
         <span>AI Designer</span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="#overview" class="active">Overview</a>
+        <a href="#film" class="active">Film</a>
+        <a href="#chapters">Chapters</a>
         <a href="#renders">Renders</a>
-        <a href="#pipeline">Pipeline</a>
       </nav>
       <div class="user" title="kamal thapaliya">KT</div>
     </header>
 
     <main>
-      <section class="intro" id="overview">
-        <p class="eyebrow">Overview</p>
-        <h1>Design cockpit</h1>
-        <p class="sub">One view of your prompts, renders and delivery queue.</p>
+      <section class="intro" id="film">
+        <p class="eyebrow">Latest render</p>
+        <h1>Why is it so hard to stop scrolling?</h1>
+        <p class="sub">A 40-second Vox-style explainer. Four forces keep the feed moving.</p>
       </section>
 
       <section class="player-card" aria-labelledby="latest-title">
         <div class="player-head">
           <div>
-            <p class="label">Latest render</p>
-            <h2 id="latest-title">Made with code</h2>
+            <p class="label">Explainer · 2026</p>
+            <h2 id="latest-title">Scroll</h2>
           </div>
           <span class="badge done">Ready</span>
         </div>
 
         <div class="video-wrap">
           <video
-            src="assets/demo.mp4"
+            id="film-video"
+            src="assets/scroll.mp4"
             controls
             playsinline
             preload="metadata"
-            poster="assets/poster.png"
+            poster="assets/scroll-poster.png"
           ></video>
         </div>
 
         <dl class="meta">
-          <div><dt>Length</dt><dd>10 s</dd></div>
+          <div><dt>Length</dt><dd>40 s</dd></div>
           <div><dt>Size</dt><dd>1920 × 1080</dd></div>
           <div><dt>Format</dt><dd>MP4 · 30 fps</dd></div>
           <div><dt>Source</dt><dd>Remotion</dd></div>
         </dl>
       </section>
 
-      <section class="stats" aria-label="Key numbers">
-        <div class="stat">
-          <p class="label">Renders this month</p>
-          <p class="value">128</p>
-          <p class="note up">+18 vs last month</p>
+      <section id="chapters" aria-labelledby="chapters-title">
+        <div class="section-head">
+          <h2 id="chapters-title">Chapters</h2>
+          <span class="muted">Click a chapter to jump to it</span>
         </div>
-        <div class="stat">
-          <p class="label">Avg render time</p>
-          <p class="value">3m 20s</p>
-          <p class="note">Last 30 days</p>
-        </div>
-        <div class="stat">
-          <p class="label">Active projects</p>
-          <p class="value">6</p>
-          <p class="note">2 in review</p>
-        </div>
-        <div class="stat">
-          <p class="label">Queue</p>
-          <p class="value">2</p>
-          <p class="note">Waiting to render</p>
+
+        <div class="chapters">
+          <button class="chapter" data-time="0">
+            <span class="n">00</span>
+            <span class="c-main">
+              <span class="c-title">Cold open</span>
+              <span class="c-note">The question, in big type.</span>
+            </span>
+            <span class="time">0:00</span>
+          </button>
+
+          <button class="chapter" data-time="5">
+            <span class="n">01</span>
+            <span class="c-main">
+              <span class="c-title">Variable rewards</span>
+              <span class="c-note">Random payoff keeps you checking.</span>
+            </span>
+            <span class="time">0:05</span>
+          </button>
+
+          <button class="chapter" data-time="14">
+            <span class="n">02</span>
+            <span class="c-main">
+              <span class="c-title">Recommendation algorithms</span>
+              <span class="c-note">Your signals train the ranking model.</span>
+            </span>
+            <span class="time">0:14</span>
+          </button>
+
+          <button class="chapter" data-time="23">
+            <span class="n">03</span>
+            <span class="c-main">
+              <span class="c-title">Notifications</span>
+              <span class="c-note">A ping is a small pull.</span>
+            </span>
+            <span class="time">0:23</span>
+          </button>
+
+          <button class="chapter" data-time="31">
+            <span class="n">04</span>
+            <span class="c-main">
+              <span class="c-title">The attention market</span>
+              <span class="c-note">Every app wants the same minutes.</span>
+            </span>
+            <span class="time">0:31</span>
+          </button>
+
+          <button class="chapter" data-time="37">
+            <span class="n">05</span>
+            <span class="c-main">
+              <span class="c-title">Close</span>
+              <span class="c-note">You can still put it down.</span>
+            </span>
+            <span class="time">0:37</span>
+          </button>
         </div>
       </section>
 
-      <section class="columns">
-        <div class="card" id="pipeline">
-          <div class="card-head">
-            <h2>Pipeline</h2>
-            <span class="muted">This week</span>
-          </div>
-          <ol class="steps">
-            <li class="step done">
-              <span class="dot"></span>
-              <div><p class="step-name">Brief</p><p class="step-note">Locked with client</p></div>
-            </li>
-            <li class="step done">
-              <span class="dot"></span>
-              <div><p class="step-name">Moodboard</p><p class="step-note">3 boards approved</p></div>
-            </li>
-            <li class="step active">
-              <span class="dot"></span>
-              <div><p class="step-name">Generate</p><p class="step-note">12 of 20 variants</p></div>
-            </li>
-            <li class="step">
-              <span class="dot"></span>
-              <div><p class="step-name">Review</p><p class="step-note">Not started</p></div>
-            </li>
-            <li class="step">
-              <span class="dot"></span>
-              <div><p class="step-name">Delivery</p><p class="step-note">Not started</p></div>
-            </li>
-          </ol>
+      <section class="stats" aria-label="Render details">
+        <div class="stat">
+          <p class="label">Length</p>
+          <p class="value">40 s</p>
+          <p class="note">6 scenes</p>
         </div>
+        <div class="stat">
+          <p class="label">Frames</p>
+          <p class="value">1200</p>
+          <p class="note">30 frames per second</p>
+        </div>
+        <div class="stat">
+          <p class="label">Resolution</p>
+          <p class="value">1920 × 1080</p>
+          <p class="note">16:9, MP4</p>
+        </div>
+        <div class="stat">
+          <p class="label">Tool</p>
+          <p class="value">Remotion</p>
+          <p class="note">React, no timeline</p>
+        </div>
+      </section>
 
-        <div class="card" id="renders">
-          <div class="card-head">
-            <h2>Recent renders</h2>
-            <span class="muted">Sample data</span>
-          </div>
-          <ul class="list">
-            <li>
-              <div class="thumb" style="--a: #8b5cf6; --b: #22d3ee"></div>
-              <div class="row-main"><p>Made with code</p><p class="muted">Intro clip · 10 s</p></div>
-              <span class="badge done">Ready</span>
-            </li>
-            <li>
-              <div class="thumb" style="--a: #f472b6; --b: #8b5cf6"></div>
-              <div class="row-main"><p>Brand loop</p><p class="muted">Square · 6 s</p></div>
-              <span class="badge done">Ready</span>
-            </li>
-            <li>
-              <div class="thumb" style="--a: #22d3ee; --b: #0ea5e9"></div>
-              <div class="row-main"><p>Product teaser</p><p class="muted">Wide · 15 s</p></div>
-              <span class="badge run">Rendering</span>
-            </li>
-            <li>
-              <div class="thumb" style="--a: #f59e0b; --b: #f472b6"></div>
-              <div class="row-main"><p>Story set</p><p class="muted">Vertical · 9:16</p></div>
-              <span class="badge wait">Queued</span>
-            </li>
-          </ul>
+      <section class="card" id="renders">
+        <div class="card-head">
+          <h2>Recent renders</h2>
+          <span class="muted">Sample data</span>
         </div>
+        <ul class="list">
+          <li>
+            <div class="thumb" style="--a: #de3a26; --b: #f2b33d"></div>
+            <div class="row-main"><p>Why is it so hard to stop scrolling?</p><p class="muted">Explainer · 40 s</p></div>
+            <span class="badge done">Ready</span>
+          </li>
+          <li>
+            <div class="thumb" style="--a: #8b5cf6; --b: #22d3ee"></div>
+            <div class="row-main"><p>Made with code</p><p class="muted">Intro clip · 10 s</p></div>
+            <span class="badge done">Ready</span>
+          </li>
+          <li>
+            <div class="thumb" style="--a: #f472b6; --b: #8b5cf6"></div>
+            <div class="row-main"><p>Brand loop</p><p class="muted">Square · 6 s</p></div>
+            <span class="badge done">Ready</span>
+          </li>
+          <li>
+            <div class="thumb" style="--a: #22d3ee; --b: #0ea5e9"></div>
+            <div class="row-main"><p>Story set</p><p class="muted">Vertical · 9:16</p></div>
+            <span class="badge wait">Queued</span>
+          </li>
+        </ul>
       </section>
     </main>
 
     <footer>
-      <p>Sample dashboard. Video made with Remotion.</p>
+      <p>Video made with Remotion. Sample dashboard.</p>
       <p class="muted">Built for kamalthapalia</p>
     </footer>
+
+    <script>
+      var film = document.getElementById("film-video");
+      document.querySelectorAll("[data-time]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          film.currentTime = Number(el.getAttribute("data-time"));
+          film.play();
+          film.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
+    </script>
   </body>
 </html>
